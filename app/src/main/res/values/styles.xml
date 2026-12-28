@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="LoginHeaderTitle">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">28sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.01</item>
+    </style>
+
+    <style name="LoginHeaderSubtitle">
+        <item name="android:textColor">#E0F2F1</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <style name="LoginCard" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardBackgroundColor">@color/bg_card</item>
+        <item name="cardCornerRadius">24dp</item>
+        <item name="cardElevation">6dp</item>
+        <item name="strokeColor">@color/stroke_subtle</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <style name="LoginInputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">16dp</item>
+        <item name="boxCornerRadiusTopEnd">16dp</item>
+        <item name="boxCornerRadiusBottomStart">16dp</item>
+        <item name="boxCornerRadiusBottomEnd">16dp</item>
+        <item name="boxStrokeColor">@color/primary_teal</item>
+        <item name="hintTextColor">@color/primary_teal</item>
+        <item name="startIconTint">@color/primary_teal</item>
+    </style>
+
+    <style name="LoginPrimaryButton" parent="Widget.Material3.Button">
+        <item name="android:layout_height">54dp</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="backgroundTint">@color/primary_teal</item>
+        <item name="cornerRadius">16dp</item>
+    </style>
+
+    <style name="LoginSecondaryButton" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:layout_height">54dp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">15sp</item>
+        <item name="strokeColor">@color/stroke_subtle</item>
+        <item name="cornerRadius">16dp</item>
+    </style>
+
+    <style name="CircleImageView">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+</resources>

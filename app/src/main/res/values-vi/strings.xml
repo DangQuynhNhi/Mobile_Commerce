@@ -1,0 +1,122 @@
+<resources>
+    <string name="app_name">BMI Calculator</string>
+    <string name="bmi_title">BMI Calculator</string>
+    <string name="bmi_subtitle">Check your Body Mass Index &amp; healthy range</string>
+
+    <string name="gender_label">Gender</string>
+    <string name="gender_male">Male</string>
+    <string name="gender_female">Female</string>
+    <string name="symbol_male">♂</string>
+    <string name="symbol_female">♀</string>
+
+    <string name="unit_metric">Metric (cm, kg)</string>
+    <string name="unit_imperial">Imperial (in, lb)</string>
+
+    <string name="hint_height_metric">Height (cm)</string>
+    <string name="hint_weight_metric">Weight (kg)</string>
+    <string name="hint_height_imperial">Height (in)</string>
+    <string name="hint_weight_imperial">Weight (lb)</string>
+
+    <string name="suffix_cm">cm</string>
+    <string name="suffix_kg">kg</string>
+    <string name="suffix_in">in</string>
+    <string name="suffix_lb">lb</string>
+
+    <string name="btn_calculate">Calculate BMI</string>
+    <string name="btn_reset">Reset</string>
+
+    <string name="result_title">Your BMI Result</string>
+    <string name="category_underweight">Underweight</string>
+    <string name="category_normal">Normal Weight</string>
+    <string name="category_overweight">Overweight</string>
+    <string name="category_obese">Obese</string>
+
+    <string name="scale_under">&lt;18.5</string>
+    <string name="scale_normal">18.5–24.9</string>
+    <string name="scale_over">25–29.9</string>
+    <string name="scale_obese">30+</string>
+
+    <string name="tip_underweight">You are below the healthy range. Consider a nutrient-rich diet to gain weight safely.</string>
+    <string name="tip_normal">Great job! Your BMI is within the healthy weight range. Keep up your balanced lifestyle.</string>
+    <string name="tip_overweight">Slightly above the healthy range. Regular physical activity and mindful eating can help.</string>
+    <string name="tip_obese">Your BMI is in the obese range. Consider consulting a healthcare professional for a tailored plan.</string>
+
+    <string name="healthy_range_format">Healthy weight range: %1$.1f – %2$.1f %3$s</string>
+    <string name="error_invalid_height">Please enter a valid height greater than 0</string>
+    <string name="error_invalid_weight">Please enter a valid weight greater than 0</string>
+
+    <!-- Login Screen -->
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Sign in to continue to your account</string>
+    <string name="login_card_title">Login System</string>
+    <string name="login_username_hint">Username</string>
+    <string name="login_password_hint">Password</string>
+    <string name="login_default_username">Nhidq</string>
+    <string name="login_btn_login">Login</string>
+    <string name="login_btn_close">Close</string>
+    <string name="login_error_username">Please enter your username</string>
+    <string name="login_error_password">Please enter your password</string>
+    <string name="login_success_welcome">Welcome, %1$s!</string>
+
+    <!-- About Me Screen -->
+    <string name="about_title">Giới thiệu bản thân</string>
+    <string name="about_name">Đặng Quỳnh Nhi</string>
+    <string name="about_mssv_badge">MSSV: K244111421</string>
+    <string name="about_role">Sinh viên lớp K24411 • Android Developer</string>
+    <string name="about_section_info">Thông tin sinh viên</string>
+    <string name="about_label_fullname">Họ và tên</string>
+    <string name="about_label_mssv">Mã số sinh viên</string>
+    <string name="about_mssv_value">K244111421</string>
+    <string name="about_label_class">Khóa / Lớp</string>
+    <string name="about_class_value">K24411</string>
+    <string name="about_section_bio">Đôi nét về bản thân</string>
+    <string name="about_bio_text">Xin chào! Mình là Đặng Quỳnh Nhi, sinh viên khóa K24411. Mình yêu thích lập trình di động Android, thiết kế giao diện UI/UX hiện đại và luôn nỗ lực học hỏi các công nghệ mới mỗi ngày.</string>
+    <string name="about_section_skills">Kỹ năng &amp; Sở thích</string>
+    <string name="about_skill_android">Android Studio</string>
+    <string name="about_skill_java_kotlin">Java &amp; Kotlin</string>
+    <string name="about_skill_uiux">UI/UX Design</string>
+    <string name="about_skill_material">Material Design 3</string>
+    <string name="about_btn_back">Quay lại</string>
+    <string name="str_calculator_application">Ứng dụng máy tính</string>
+    <string name="str_amount_tax">Ứng dụng tính thuế TNCN</string>
+    <string name="str_salary">Lương Gross</string>
+    <string name="str_salary_net">LƯƠNG NET (THỰC NHẬN)</string>
+    <string name="str_tax_simple">Thuế đơn giản</string>
+    <string name="str_tax_full_topping">Thuế đầy đủ</string>
+    <string name="str_tax_amount">THUẾ TNCN PHẢI NỘP</string>
+    <string name="str_close">Đóng</string>
+    <string name="str_dependents">Số người phụ thuộc (giảm trừ gia cảnh)</string>
+    <string name="str_region">Vùng lương tối thiểu (2026)</string>
+    <string name="str_tax_detail">Chi tiết khấu trừ</string>
+    <string name="str_tax_header_title">Tính thuế TNCN 2026</string>
+    <string name="str_tax_header_subtitle">Luật Việt Nam 2026 • Bảo hiểm &amp; Giảm trừ gia cảnh</string>
+    <string name="str_tax_not_calculated">Chưa tính</string>
+    <string name="str_unit_million">tr</string>
+    <string name="str_unit_person">người</string>
+    <string name="str_minus">−</string>
+    <string name="str_plus">+</string>
+    <string name="str_detail_gross">Lương Gross</string>
+    <string name="str_detail_bhxh">BHXH (8%, trần 50.6tr)</string>
+    <string name="str_detail_bhyt">BHYT (1.5%, trần 50.6tr)</string>
+    <string name="str_detail_bhtn_fmt">BHTN (1%%, trần %.1ftr)</string>
+    <string name="str_detail_total_ins">Tổng bảo hiểm</string>
+    <string name="str_detail_personal_ded">Giảm trừ bản thân</string>
+    <string name="str_detail_dep_ded_fmt">Giảm trừ %d người phụ thuộc (×6.2tr)</string>
+    <string name="str_detail_taxable">Thu nhập tính thuế</string>
+    <string name="str_detail_law_note">Căn cứ Nghị định 161/2026/NĐ-CP &amp; Biểu thuế lũy tiến 5 bậc 2026</string>
+    <string name="str_back_desc">Quay lại</string>
+    <string name="str_error_empty_salary">Vui lòng nhập mức lương</string>
+    <string name="str_error_invalid_salary">Mức lương không hợp lệ</string>
+    <string name="str_error_invalid_number">Vui lòng nhập số hợp lệ</string>
+    <string name="str_error_invalid_dependents">Số người phụ thuộc không hợp lệ</string>
+    <string name="str_ask_for_close">Bạn có chắc chắn muốn thoát không?</string>
+    <string name="str_ask_yes">Ừ! Thoát</string>
+    <string name="str_ask_no">Không !!!</string>
+    <string-array name="arr_regions_2026">
+        <item>Vùng I (5.31tr - Trần BHTN 106.2tr)</item>
+        <item>Vùng II (4.73tr - Trần BHTN 94.6tr)</item>
+        <item>Vùng III (4.14tr - Trần BHTN 82.8tr)</item>
+        <item>Vùng IV (3.70tr - Trần BHTN 74.0tr)</item>
+    </string-array>
+
+</resources>

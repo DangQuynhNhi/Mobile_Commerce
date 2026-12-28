@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Brand & Surface Palette -->
+    <color name="bg_screen">#F4F7FB</color>
+    <color name="bg_card">#FFFFFFFF</color>
+    <color name="bg_subtle">#EEF2F8</color>
+    <color name="primary_teal">#0D9488</color>
+    <color name="primary_teal_light">#CCFBF1</color>
+    <color name="primary_teal_dark">#0F766E</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="stroke_subtle">#E2E8F0</color>
+
+    <!-- BMI Category Colors -->
+    <color name="bmi_underweight">#3B82F6</color>
+    <color name="bmi_underweight_bg">#DBEAFE</color>
+    <color name="bmi_normal">#10B981</color>
+    <color name="bmi_normal_bg">#D1FAE5</color>
+    <color name="bmi_overweight">#F59E0B</color>
+    <color name="bmi_overweight_bg">#FEF3C7</color>
+    <color name="bmi_obese">#EF4444</color>
+    <color name="bmi_obese_bg">#FEE2E2</color>
+    <color name="myyellow">#FFEB3B</color>
+    <color name="mypink">#94136E</color>
+    <color name="mywhite">#FDFD</color>
+
+    <!-- Calculator Palette -->
+    <color name="calc_key_num">#FFFFFFFF</color>
+    <color name="calc_key_func">#FFE8EFF7</color>
+    <color name="calc_key_op">#FFD9F3F0</color>
+    <color name="calc_key_clear">#FFFEE2E2</color>
+    <color name="calc_key_clear_text">#FFDC2626</color>
+    <color name="calc_mem_disabled">#FFCBD5E1</color>
+</resources>
